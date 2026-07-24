@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1542
+slug  : the-piece-rate
+seal  : 14a88420eb6ceb746f7be529397664dc2ee91b19d1bfac0c3c5e6e2401e5dddd
+prev  : eb053de53ebe6491c87ce794b3d2c89123cf64c2a7bbf7f34a228e8793e359d9
+link  : 25db91e73a205be6600c15cc402eaf6409ca01d2d4f7591853f3c6b51a2ac5b3
+head  : ef1e6cffb86c401986e408043ee13d82db03495dc2bb5973a74fc431a76fb416
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
